@@ -1,0 +1,16 @@
+{
+  "selection_metric": "val_macro_f1",
+  "tie_break": "val_loss",
+  "min_delta": 0.007702703440861269,
+  "patience": 4,
+  "counter_reset_epochs": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "max_epochs": 15,
+  "lr_schedule_T_max": 15,
+  "n_pilot_runs": 9,
+  "bootstrap": "paired, over validation tracks, 1000 resamples"
+}
